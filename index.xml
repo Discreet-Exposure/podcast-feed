@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>My Awesome Podcast</title>
+    <link>https://github.com</link>
+    <language>en-us</language>
+    <itunes:author>Your Name</itunes:author>
+    <itunes:summary>This is a podcast I am building using n8n!</itunes:summary>
+    <itunes:image href="https://via.placeholder.com/3000.jpg"/>
+    <itunes:category text="Technology"/>
+    </channel>
+</rss>
